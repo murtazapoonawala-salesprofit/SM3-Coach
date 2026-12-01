@@ -1,0 +1,8 @@
+{
+  "name": "sm3-coach",
+  "description": "Coach and sales assistant for the SM3 workshop \"Securing More Meaningful Meetings\": fills the SM3 Planner step by step and helps with any prospecting task (ICP, observations, pitch, email, meetings).",
+  "author": {
+    "name": "Sales & Profit"
+  },
+  "keywords": ["sales", "prospecting", "sm3", "workshop"]
+}

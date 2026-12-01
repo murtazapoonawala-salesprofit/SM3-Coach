@@ -1,0 +1,17 @@
+{
+  "name": "sm3",
+  "owner": {
+    "name": "Sales & Profit"
+  },
+  "metadata": {
+    "description": "The SM3 Coach for the Sales & Profit workshop \"Securing More Meaningful Meetings\"."
+  },
+  "plugins": [
+    {
+      "name": "sm3-coach",
+      "source": "./plugins/sm3-coach",
+      "description": "Coach and sales assistant for the SM3 workshop: fills the SM3 Planner step by step and helps with any prospecting task.",
+      "category": "productivity"
+    }
+  ]
+}
