@@ -29,7 +29,7 @@ The coach follows this order exactly (the step list is in SKILL.md, "The planner
 
 | Section | Columns |
 |---|---|
-| About our company and ICP (name and company sit at the top) | Our ICP · Company Context Card (deck: "Know What We Sell Before You Start Selling"): What we sell · Outcomes we deliver · Customers we serve best · Proof we can share |
+| About our company and ICP (name and company sit at the top) | Our ICP (Industry · Geography · Firmographics · Psychographics, then one statement) · Company Context Card (deck: "Know What We Sell Before You Start Selling"): What we sell · Outcomes we deliver · Customers we serve best · Proof we can share |
 | Five Customers Worth Approaching (5 rows) | **The account:** Company Name · Opportunity · Relevance score (out of 12: ICP fit, opportunity relevance, proof we can show, access; 1 to 3 each; 10–12 approach now, 7–9 nurture, 6 or less park) · **Understanding Customer's Business:** How they make money · Challenge they're facing (C) · Business Hypothesis (Because [what we saw], they may be under stress to [pressure], so they may value [outcome]) |
 | Decision influencers and their need | **Choose one account on basis of relevance score:** Account · Name, designation, location · Role (VETO / User / Gatekeeper / Coach) · **Need & NBTN:** Need · Need Behind the Need (5 people) |
 | Discovery questions (PROFIT) for a Decision influencer | Name · Role (one person) · P · R · O · F · I · T (one question each) |

@@ -34,7 +34,7 @@ Keep the sources for the observations shown in the planner's Research notes; no 
 (The row above only shows the format. Use what your research found.)
 
 - Strongest first: a recent change that fits our offer best. Usually 3 to 6 rows; never pad the list.
-- Each observation is one plain, factual line, the way you'd say it in an email's first line. An unverified one says "to verify".
+- Each observation is **one plain, factual line, about 20 words**, the way you'd say it in an email's first line. One fact, simple words, no stacked dates and counts. E.g. "WhiteOak isn't running Google or Meta ads for its Contra Fund NFO; Mirae Asset is." An unverified one says "to verify".
 - **Type:** **External** (something we can see about them) or **Internal** (from our experience with similar companies or roles).
 
 > ---
@@ -46,7 +46,7 @@ Then stop and wait.
 ## Step 2: Why-Now Hypothesis
 
 Built from the chosen observation, the chosen person and their NBTN, in the workshop's shape (slide: "Creating a Credible Why-Now Hypothesis"):
-**Because [observation we saw], [person] may now need to [achieve, fix or maintain something], so a conversation about [topic] may be timely.**
+**Because [observation we saw], [person] may now need to [achieve, fix or maintain something], so a conversation about [topic] may be timely.** About 35 words, plain, one simple clause in each part.
 
 > **SM3 Planner · First contact · Why-Now Hypothesis**
 >

@@ -7,9 +7,11 @@
 
 ## About our company and ICP
 
-| Our ICP |
-|---|
-| |
+| Industry | Geography | Firmographics | Psychographics |
+|---|---|---|---|
+| | | | |
+
+**Our ICP:** 
 
 **Know What We Sell Before You Start Selling · Company Context Card**
 

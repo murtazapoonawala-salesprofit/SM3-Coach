@@ -15,6 +15,8 @@ This is a **wow moment** for participants: take the time to research properly. G
 - **The account right now:** the observation from step 3 and the Business Hypothesis from step 4: what this person needs **because of it**.
 - **Turn complaints into needs.** "Our agency brings clicks but no applications" becomes "The need is to turn more NFO visitors into applications."
 
+Keep each **Need** and **NBTN** to **one short sentence, about 25 words**, in plain words, with no figures unless one is needed (the detail stays in the Research notes).
+
 Each person gets **one Need** our offer can meet, and **one Need Behind the Need**: the bigger reason driving it (fund mobilisation, AUM growth, cost of acquiring investors, a board promise, compliance risk, recognition). The NBTN is **bigger than the request** and specific to **that role**: the CEO's NBTN is not the Head of Digital's.
 
 **Tone: third person, like the workshop's examples (slide: "Examples, Need and NBTN"):**
@@ -40,7 +42,7 @@ Then the three choices (SKILL.md):
 
 ## Step 2: choose one decision influencer
 
-Just the names and roles, nothing else:
+Just the names and roles, then two ways to answer:
 
 > **SM3 Planner · Discovery questions (PROFIT) · Choose one decision influencer**
 >
@@ -52,15 +54,34 @@ Just the names and roles, nothing else:
 >
 > ---
 > **👉 Your turn**
-> Who will you reach out to first? Type the name.
+> Who will you reach out to first?
+> - **One of these 5:** type the name.
+> - **Your own contact** at [Account]: type their **first name, last name, designation, LinkedIn URL**, and what you feel they are: **VETO, User, Gatekeeper or Coach**.
 
-Then stop and wait. Save the **Name** and **Role** in the PROFIT section's header. From here on, everything is for **this one person** at this one account.
+Then stop and wait.
+
+- **One of the 5:** save the **Name** and **Role** in the PROFIT section's header and go to Step 3.
+- **Their own contact:**
+  1. Keep their details as given; the account stays the same. Use the LinkedIn URL only for business clues (title, team, time in role). If the page doesn't open, search the name and company on the web instead; never ask for a LinkedIn login. If what you find doesn't match (a different title, or they've moved), say so in one line.
+  2. If their role choice looks off, suggest one change in one line (e.g. "As Head of Digital, he is more likely User / Coach than VETO"); their choice wins.
+  3. Write this person's **Need** and **Need Behind the Need** the same way as Step 1, and show one short table:
+
+     > | Name | Designation | Role | Need | Need Behind the Need |
+     > |---|---|---|---|---|
+     > | … | … | … | The need can be to … | The NBTN would be to … |
+
+     Then the three choices: **1. Go ahead**: save and start the PROFIT questions · **2. Change it** · **3. More**: other options for the Need or NBTN.
+  4. Save them as a sixth row in the decision influencers table (marked "own contact", with the LinkedIn URL in the Research notes), and their Name and Role in the PROFIT section's header.
+
+From here on, everything is for **this one person** at this one account.
 
 ## Step 3: PROFIT discovery questions (one letter at a time)
 
 Go through **P → R → O → F → I → T in order, one question per reply**. After each question, the participant says what they think **[Name] would answer**, from [Name]'s point of view. The next question **builds on that likely answer**, the way a real conversation moves.
 
-Build every question from this person's Need and NBTN, the account's Business Hypothesis, the observation and the likely answers so far. Workshop rules: none can be answered from their website; at least one explores the cost of things staying as they are; at least one can reveal the NBTN ("What's made this a priority now?"). Open questions, plain words, said the way you'd ask on a call.
+Build every question from this person's Need and NBTN, the account's Business Hypothesis, the observation and the likely answers so far. Workshop rules: none can be answered from their website; at least one explores the cost of things staying as they are; at least one can reveal the NBTN ("What's made this a priority now?").
+
+**Real-life test:** would a rep actually ask this, out loud, on a call? If not, simplify it. **One question only** (no "and", no two-part questions), **about 20 words**, plain words, no figures or targets quoted back at them. E.g. "Where do you see most of your new investors coming from this year?", not "As you work towards free cash flow by FY27, where do you see the next lakh investors coming from: distributors, direct, or both?"
 
 **Each letter (6 replies):**
 

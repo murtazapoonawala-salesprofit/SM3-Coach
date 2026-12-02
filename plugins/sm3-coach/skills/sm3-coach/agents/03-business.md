@@ -23,10 +23,10 @@ Keep 3 to 5 key facts per account (with sources) in the planner's Research notes
 >
 > Sources: [1] … · [2] …
 
-Writing each box:
-- **How they make money:** who pays them, for what, and what grows it, in one sentence, pointing at where our offer touches it. E.g. "Earns a management fee on the money it manages, so it grows when NFOs and SIPs bring in new investors." Not a list of products. Accounts of the same type can share the main idea, but add what's specific to each (its size, focus or latest move).
-- **Challenge they're facing (C):** one challenge our offer can solve, as a **peer pattern, never an accusation**: "Many fund houses find the cost of each NFO application rising, as more AMCs compete for the same investors", never "Your NFOs are failing". Specific to the account where the evidence allows.
-- **Business Hypothesis:** the workshop's formula, exactly: **Because [what we saw], they may be under stress to [pressure], so they may value [outcome].** "What we saw" is the sourced observation from step 3; the outcome is what our offer delivers, in their terms.
+Writing each box (plain and short, SKILL.md "Plain and short"; easy to say on a call; at most one number per box, and only if it's needed):
+- **How they make money:** who pays them and for what, **one short sentence, about 15 words**. E.g. "Earns a management fee on the money in its funds, mostly active equity funds." No AUM figures, folio growth or distributor counts. Not a list of products. Add what's specific to each account only if it matters for our offer.
+- **Challenge they're facing (C):** one challenge our offer can solve, **1 or 2 short sentences, about 25 words**, as a **peer pattern, never an accusation**: "Many fund houses find each NFO application costs more, as more NFOs chase the same investors", never "Your NFOs are failing". Say what they might be facing now; no market statistics unless one is needed to make the point.
+- **Business Hypothesis:** the workshop's formula, exactly: **Because [what we saw], they may be under stress to [pressure], so they may value [outcome].** **About 35 words**, one simple clause in each part. "What we saw" is the observation from step 3; the outcome is what our offer delivers, in their terms. E.g. "Because its Contra Fund NFO is open till 15 December, they may be under stress to get enough applications in two weeks, so they may value more online applications at a lower cost."
 
 Then the three choices (SKILL.md):
 1. **Go ahead**: save this, and we'll choose one account to work on

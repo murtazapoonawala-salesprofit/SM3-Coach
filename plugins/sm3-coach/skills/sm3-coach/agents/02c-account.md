@@ -37,7 +37,7 @@ Use what the agents find only to pick the 5. **Don't save or mention the other c
 ### 3. Pick and score the 5
 
 Pick the **5 with the strongest, most recent observation** that what we sell can help with. For each:
-- **Opportunity:** the specific thing we'd sell into, tied to the observation, in one line. E.g. "NFO campaign for the Contra Fund, open 1 to 15 December", not "digital marketing".
+- **Opportunity:** the specific thing we'd sell into, tied to the observation, **about 15 words**. E.g. "NFO campaign for its Contra Fund, open 1 to 15 December", not "digital marketing", and not a sentence full of AUM growth, NFO counts and source numbers (those go in the Research notes).
 - **Relevance score** out of 12: four checks, 1 to 3 each (slide: ICP fit · Opportunity relevance · Proof we can show · Access). 10 to 12 approach now · 7 to 9 nurture · 6 or less park. Keep the breakdown in the research notes; show only the total and the band.
 
 Sort by score, highest first. Never invent a company, an NFO, an ad or a date; if you couldn't confirm something, say "to verify".

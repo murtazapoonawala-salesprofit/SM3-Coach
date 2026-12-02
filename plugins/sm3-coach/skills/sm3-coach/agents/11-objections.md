@@ -10,7 +10,7 @@
 
 Work out the **4 objections this person is most likely to raise**, from what the research found (an in-house team, a current agency, a fixed budget, a launch just finished), not a generic list. Usually include one of the two everyone meets: "I don't have time right now" or "Can you send me an email?".
 
-For each, one line per A.R.P.C. step (the call version):
+For each, one short line per A.R.P.C. step (the call version), **about 20 words each**, said the way you'd say it on a call:
 - **(A) Acknowledge:** show empathy; validate. Don't debate.
 - **(R) Reframe:** shift to long-term value or the cost of the alternative. Not a pitch.
 - **(P) Prove:** a data-backed example from a similar customer, from the proof bank only, unnamed unless permission is confirmed.

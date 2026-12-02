@@ -18,12 +18,12 @@ Open with one line saying what we're working on now, then ask only the basics:
 > ---
 > **👉 Your turn**
 > One line each:
-> 1. Your **name, designation and company** (skip what you've already told me)
+> 1. Your **name and company** (skip if you've already told me)
 > 2. **What we sell**, in plain words. If you sell several things, which one are we working on?
 > 3. **Outcomes we deliver**: what customers get, with a number if you have one
 > 4. **One proof**: a similar customer and their result. Can we name them?
 
-Never ask for their best customers here: **Customers we serve best** comes from the ICP, their files and research.
+Never ask for their designation (it adds nothing to the card) or their best customers here: **Customers we serve best** comes from the ICP, their files and research.
 
 Then stop and wait.
 
@@ -61,10 +61,12 @@ Then reply, with the deck's four boxes as the table headings, in the deck's orde
 >
 > **Please check:** [only if needed, at most 3 short bullets: a mismatch between files (e.g. "founded 2012" vs "15 years"), a number you couldn't confirm, or a client you shouldn't name]
 
-- **What we sell:** our offerings, in plain words a customer would use; the focus offering first.
-- **Outcomes we deliver:** results customers can measure, with a number and time frame.
-- **Customers we serve best:** who gets the most value, in one line (from the ICP, their files and research). Names only if they're happy to.
-- **Proof we can share:** a similar customer plus a result. Unnamed unless they confirm they can name the client.
+Each box **about 20 words**, in words a customer would use; at most one number (SKILL.md "Plain and short").
+
+- **What we sell:** our offerings, in plain words; the focus offering first. E.g. "Google, YouTube and Meta ads for a fund house's NFO while it's open, with an easy sign-up page." Not "NFO campaigns timed to the subscription window with creatives checked against SEBI and AMFI rules".
+- **Outcomes we deliver:** a result customers can measure, with one number. E.g. "More NFO applications at a lower cost per application."
+- **Customers we serve best:** who gets the most value, in one short line (from the ICP, their files and research). E.g. "Mid-size fund houses that launch 2+ NFOs a year and judge us on numbers." Names only if they're happy to.
+- **Proof we can share:** a similar customer plus one result. E.g. "For a top-20 fund house, we cut the cost per NFO application by 24%." Unnamed unless they confirm they can name the client.
 
 Then the three choices (SKILL.md): **1. Go ahead**: save this and find five customers worth approaching · **2. Change it** · **3. More**: other options for any box (name the box).
 

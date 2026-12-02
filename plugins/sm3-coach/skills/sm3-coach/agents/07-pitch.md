@@ -7,6 +7,8 @@
 
 ## Step 1: Problem · Impact · Differentiator / Offer · Proof line (one line each)
 
+Each box **about 20 words**, plain, easy to say on a call; at most one number (SKILL.md "Plain and short").
+
 **Research and think first (silently):**
 - **Problem:** what their industry faces, from the account's Challenge and the person's Need. Industry level, never a claim about them, never our product. "Many fund houses get good NFO traffic, but few visitors finish the application."
 - **Impact:** why it matters now, in this person's terms (their KPI and NBTN). A number only if you can justify it.

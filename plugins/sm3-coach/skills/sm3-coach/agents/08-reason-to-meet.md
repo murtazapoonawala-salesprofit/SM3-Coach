@@ -8,7 +8,7 @@
 ## Step 1: UMO
 
 The workshop's format: **To call [Customer's Company / division / specific area] for [Product / service / solution] by [Meeting Date].** Check it silently against the five UMO criteria (slide: Aligned to ICP · Specific and crisp · Product, service or solution-related · Timeline focused · Avoid "and") and fix anything that fails before showing it.
-- **One offering**, matched to the person's Need and NBTN.
+- **One offering**, matched to the person's Need and NBTN. Each fill-in a few words; the sentence about 15 words.
 - **The date comes from their world** (the NFO opening, a launch, a deadline), not our quarter end. Mark it "to confirm" if it's a guess.
 
 > **SM3 Planner · First contact · UMO**
@@ -26,7 +26,7 @@ Then the three choices (SKILL.md):
 
 ## Step 2: BCA and MCA (two lines each)
 
-Rules (Sales & Profit's SSP): **the customer takes the action**, not us ("[Name] shares last NFO's application numbers by Friday", not "we send a proposal") · realistic for a first conversation and within their authority · measurable, with a time · the MCA still moves things forward ("I'll think about it" is not an MCA).
+Each line **about 15 words**, plain. Rules (Sales & Profit's SSP): **the customer takes the action**, not us ("[Name] shares last NFO's application numbers by Friday", not "we send a proposal") · realistic for a first conversation and within their authority · measurable, with a time · the MCA still moves things forward ("I'll think about it" is not an MCA).
 
 > **SM3 Planner · First contact · BCA and MCA**
 >
