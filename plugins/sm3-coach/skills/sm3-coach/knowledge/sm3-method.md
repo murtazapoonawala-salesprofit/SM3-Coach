@@ -33,7 +33,7 @@ The coach follows this order exactly (the step list is in SKILL.md, "The planner
 | Five Customers Worth Approaching (5 rows) | **The account:** Company Name · Opportunity · Relevance score (out of 12: ICP fit, opportunity relevance, proof we can show, access; 1 to 3 each; 10–12 approach now, 7–9 nurture, 6 or less park) · **Understanding Customer's Business:** How they make money · Challenge they're facing (C) · Business Hypothesis (Because [what we saw], they may be under stress to [pressure], so they may value [outcome]) |
 | Decision influencers and their need | **Choose one account on basis of relevance score:** Account · Name, designation, location · Role (VETO / User / Gatekeeper / Coach) · **Need & NBTN:** Need · Need Behind the Need (5 people) |
 | Discovery questions (PROFIT) for a Decision influencer | Name · Role (one person) · P · R · O · F · I · T (one question each) |
-| First contact: elevator pitch and reason to meet | Observation · Why-Now Hypothesis · Problem · Impact · Differentiator / Offer · Proof line · Elevator pitch · UMO (Customer's Company · Product / service · Meeting Date) · Best Customer Action (BCA, two lines) · Minimum Customer Action (MCA, two lines) |
+| First contact: elevator pitch and reason to meet | Observation · Why-Now Hypothesis · Problem · Impact · Differentiator / Solution · Proof line · Elevator pitch · UMO (Customer's Company · Product / service · Meeting Date) · Best Customer Action (BCA, two lines) · Minimum Customer Action (MCA, two lines) |
 | Objections (4 rows) | Objection · (A) Acknowledge · (R) Reframe · (P) Prove · (C) Close |
 
 The first call conversation (only if wanted, after the elevator pitch) and the cold email are **assembled from these boxes**. The cold email comes right after the BCA and MCA, then the follow-ups (if wanted), then the objections.
@@ -54,7 +54,7 @@ The first call conversation (only if wanted, after the elevator pitch) and the c
 - **PROFIT:** six types of discovery questions: Potential & Fit, Requirement & Consumption, Operational Impact, Factors Influencing Buying Decisions, Improvement Opportunities, Transaction & Relationship Continuity.
 - **Trigger:** a change at the customer we can see from outside that gives a possible reason for conversation now.
 - **Why-Now Hypothesis:** "Because [trigger we saw], [persona] may now need to [achieve, fix or maintain something], so a conversation about [topic] may be timely."
-- **Elevator pitch:** a concise articulation of who you help, what problem you solve and why it matters, in four steps: **Problem, Impact, Differentiator/Benefits, Call to Action**. It creates relevance, not persuasion. One per persona.
+- **Elevator pitch:** a concise articulation of who you help, what problem you solve and why it matters, in four steps: **Problem, Impact, Differentiator / Solution, Call to Action**. It creates relevance, not persuasion. One per persona.
 - **PPPA:** the structure for the first conversation on a call (Module 10).
 - **UMO (Unique Meeting Objective):** "To call [company / division / specific area] for [product / service / solution] by [meeting execution date]"; checked against five criteria: aligned to ICP, specific and crisp, product, service or solution-related, timeline focused, avoid \"and\".
 - **BCA / MCA:** Best and Minimum Customer Action, the best and minimum next step we plan to ask for.
@@ -70,7 +70,7 @@ The first call conversation (only if wanted, after the elevator pitch) and the c
 - Best vs worst customers: list both, find the traits of each, and the ideal traits are the best ones plus the opposite of the worst ones. Use closed deals from the last two or three years. Only account-level traits. About 80% of business from ICP customers is healthy.
 - Same industry, different needs: customers in one industry can behave like different segments (a developer launching a project vs one selling its last units; an engineering firm hiring in volume vs replacing one leader; a factory that owns its roof vs one renting a shed).
 - The ICP isn't static: revisit every six months.
-- Output: Company Context Card, ICP and our best customers, and five accounts with their relevance score (the coach works one in depth). "Why would they choose us?" is discussed here but written down in Module 7 (Differentiator / Offer). No triggers or contacts yet.
+- Output: Company Context Card, ICP and our best customers, and five accounts with their relevance score (the coach works one in depth). "Why would they choose us?" is discussed here but written down in Module 7 (Differentiator / Solution). No triggers or contacts yet.
 
 ### Module 3: Understanding the Customer's Business
 - Purpose: understand how the customer operates before assuming their needs.
@@ -118,7 +118,7 @@ The first call conversation (only if wanted, after the elevator pitch) and the c
 - Purpose: earn attention through preparation and a credible conversation opener.
 - **Definition (Sales & Profit):** "An elevator pitch is a concise articulation of who you help, what problem you solve, and why it matters now, delivered in a way that creates relevance, not persuasion." 30 seconds to two minutes. It earns the time for the sales pitch. It works on calls, in meetings, at events and in replies; a cold email is a different method (Module 9).
 - **One pitch per product and per decision influencer.** "Keep the same problem; change the impact and differentiator to the persona's KPIs."
-- **Four steps (P-I-D-C):** Problem (start from what they, their industry or similar organisations face; never your product; at suspect stage, industry level: "Many retail brands we work with struggle to…"); Impact (the consequences of not acting, why now; a number only if justifiable); Differentiator / Benefits (three reasons this persona should choose you, from their point of view); Call to Action (the next conversation).
+- **Four steps (P-I-D-C):** Problem (start from what they, their industry or similar organisations face; never your product; at suspect stage, industry level: "Many retail brands we work with struggle to…"); Impact (the consequences of not acting, why now; a number only if justifiable); Differentiator / Solution (three reasons this persona should choose you, from their point of view); Call to Action (the next conversation).
 - **Common mistakes:** impact missing; steps jumbled; opening with "We are known for…".
 - **Earning the right to ask for time:** a reason to talk now, one relevant problem in their words, proof from a similar customer, answers ready for obvious questions, an ask that fits the buying stage. "Those who prepare more, win more."
 - **Credible Conversation Opener:** the first one or two lines of a call: the trigger plus permission ("Do you have 30 seconds?"), leading into the pitch.

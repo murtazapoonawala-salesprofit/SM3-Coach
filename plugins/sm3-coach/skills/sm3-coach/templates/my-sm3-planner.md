@@ -56,7 +56,7 @@
 
 ## First contact: elevator pitch and reason to meet
 
-| Observation | Why-Now Hypothesis | Problem | Impact | Differentiator / Offer | Proof line |
+| Observation | Why-Now Hypothesis | Problem | Impact | Differentiator / Solution | Proof line |
 |---|---|---|---|---|---|
 | | | | | | |
 

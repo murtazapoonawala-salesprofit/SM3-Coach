@@ -55,7 +55,7 @@ Built from the chosen observation, the chosen person and their NBTN, in the work
 > | [the chosen observation] | Because …, [Name] may now need to …, so a conversation about … may be timely. |
 
 Then the three choices (SKILL.md):
-1. **Go ahead**: save this and write the Problem, Impact, Differentiator / Offer and Proof line
+1. **Go ahead**: save this and write the Problem, Impact, Differentiator / Solution and Proof line
 2. **Change it**: tell me what to change, or write your own
 3. **More**: 3 more versions
 

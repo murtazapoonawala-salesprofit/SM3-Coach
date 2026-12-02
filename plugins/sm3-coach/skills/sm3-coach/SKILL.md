@@ -28,7 +28,7 @@ The coach follows the printed SM3 Planner, top to bottom. Nothing outside this f
 | 9 | Discovery questions (PROFIT) | P · R · O · F · I · T | **One letter per reply**: a question, then the participant's likely answer from the person's side; the next question builds on it | `agents/05-needs.md` Step 3 |
 | 10 | First contact: elevator pitch and reason to meet | Observation | Observations found, with type (External / Internal); they pick one | `agents/06-why-now.md` Step 1 |
 | 11 | First contact | Why-Now Hypothesis | One statement | `agents/06-why-now.md` Step 2 |
-| 12 | First contact | Problem · Impact · Differentiator / Offer · Proof line | One line each | `agents/07-pitch.md` Step 1 |
+| 12 | First contact | Problem · Impact · Differentiator / Solution · Proof line | One line each | `agents/07-pitch.md` Step 1 |
 | 13 | First contact | Elevator pitch | The pitch only (short); then ask **yes / no** to plan the first call conversation (Permission Opener · Problem Statement · Solution Brief · Proof & Social Validation · CTA) | `agents/07-pitch.md` Steps 2–3 |
 | 14 | First contact | UMO: Customer's Company · Product / service · Meeting Date | One UMO | `agents/08-reason-to-meet.md` Step 1 |
 | 15 | First contact | Best Customer Action (BCA) · Minimum Customer Action (MCA) | Two lines each | `agents/08-reason-to-meet.md` Step 2 |

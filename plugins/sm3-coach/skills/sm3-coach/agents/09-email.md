@@ -16,7 +16,7 @@ The cold email framework (exactly as taught): **Hi Firstname → Observation →
 - **Default (always, unless the participant asks for an offer):** one sentence that says how we helped a similar client solve **the same challenge** with what we sell, and the result. Take it from the Differentiator and the Proof line.
   *"We recently helped (Client 1), another fund house, increase NFO registrations by (X%) through targeted investor campaigns and a simpler sign-up journey."*
 - **Match the proof to the challenge.** Challenge about getting more sign-ups → a registrations or applications result. Challenge about cost → a cost-per-application result. Challenge about drop-offs → a drop-off result. Pick the proof from the proof bank that answers the challenge line, not just the biggest number.
-- **Never put the offer in by default**, even if the Differentiator / Offer box has one.
+- **Never put the offer in by default**, even if the Company Profile has one.
 
 Write for the chosen account, but so most lines would still be true for any company showing the same observation (only the name, the observation details and at most one line should need changing).
 
@@ -67,7 +67,7 @@ Only if they ask ("add an offer", "5 offers", choice 3 → offers): give **5 off
 |---|---|
 | 1 | … |
 
-A good offer is **specific** (what, how many, by when), **low effort** for them, **useful even if they never buy**, and close to what they really sell. No "free consultation" or "free audit". If their Differentiator / Offer box already has an offer, make it number 1.
+A good offer is **specific** (what, how many, by when), **low effort** for them, **useful even if they never buy**, and close to what they really sell. No "free consultation" or "free audit". If their Company Profile already has an offer they can make, make it number 1.
 
 They type a number (or their own). Rewrite Email 1 with that offer as "What we can do", keep the matched proof as the outcome, run the final check, and show it with the same three choices.
 

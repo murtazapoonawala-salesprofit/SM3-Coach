@@ -8,7 +8,7 @@ Practical notes from outbound practitioners who send cold email at scale, adapte
 
 ## Offers (email only, on standby)
 - **By default the coach writes "what we can do + a similar client's result, matched to the challenge".** The offer is on standby: the coach suggests offers only when the participant asks (5 offer statements to choose from), then rewrites the email with the one they pick.
-- A good offer can be the strongest line. It comes from the **Differentiator / Offer** box (First contact).
+- A good offer can be the strongest line. It comes from the Company Profile's **Offer they can make** (email only, on standby), never from the Differentiator / Solution box.
 - A good offer is **specific** (what, how many, by when), **low effort** for them, **useful even if they never buy**, and sits right next to what we really sell (no bait-and-switch). Examples: 5 ad copies to test against their best ones; 3 screened profiles against their job description.
 - Weak offers: "free consultation", "free audit", "book a strategy call". Buyers read these as a sales pitch.
 - Concrete risk reversal can help: pay only if you hire, pay per result.

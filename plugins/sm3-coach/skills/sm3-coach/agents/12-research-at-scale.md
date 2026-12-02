@@ -97,7 +97,7 @@ Run the planner steps for this one company, in order, with **one statement per b
 | 2 | Decision influencers (5) · Need and NBTN for each | `agents/04-people.md` Step 2 · `agents/05-needs.md` Step 1 |
 | 3 | One decision influencer · PROFIT questions | `agents/05-needs.md` Steps 2 and 3 |
 | 4 | Observation · Why-Now Hypothesis | `agents/06-why-now.md` |
-| 5 | Problem · Impact · Differentiator / Offer · Proof line · Elevator pitch · Email 1 | `agents/07-pitch.md` · `agents/09-email.md` Part B |
+| 5 | Problem · Impact · Differentiator / Solution · Proof line · Elevator pitch · Email 1 | `agents/07-pitch.md` · `agents/09-email.md` Part B |
 
 Muse prompts only if the participant asks (`knowledge/muse-briefs.md`).
 

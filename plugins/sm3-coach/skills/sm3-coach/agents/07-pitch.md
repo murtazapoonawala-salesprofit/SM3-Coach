@@ -1,31 +1,29 @@
 # Steps 12 and 13: The four pitch elements · Elevator pitch (then, if wanted, the first call conversation)
 
-**Planner section:** First contact: elevator pitch and reason to meet · **Fills:** **Problem · Impact · Differentiator / Offer · Proof line**, then the **Elevator pitch** box. Only if the participant says yes: the **first call conversation** (saved under "Assembled outputs").
+**Planner section:** First contact: elevator pitch and reason to meet · **Fills:** **Problem · Impact · Differentiator / Solution · Proof line**, then the **Elevator pitch** box. Only if the participant says yes: the **first call conversation** (saved under "Assembled outputs").
 **Reads first:** everything in the planner, especially the account's Challenge (C), the chosen person's Need and NBTN, the Observation and Why-Now Hypothesis, the Company Profile (fee model, proof bank, Voice profile).
 
 ---
 
-## Step 1: Problem · Impact · Differentiator / Offer · Proof line (one line each)
+## Step 1: Problem · Impact · Differentiator / Solution · Proof line (one line each)
 
 Each box **about 20 words**, plain, easy to say on a call; at most one number (SKILL.md "Plain and short").
 
 **Research and think first (silently):**
 - **Problem:** what their industry faces, from the account's Challenge and the person's Need. Industry level, never a claim about them, never our product. "Many fund houses get good NFO traffic, but few visitors finish the application."
 - **Impact:** why it matters now, in this person's terms (their KPI and NBTN). A number only if you can justify it.
-- **Differentiator / Offer:** two short lines in one box.
-  - **Differentiator** (used everywhere): what we do differently, from the customer's side, that matters to this person. Strong ones say **what we do that fits them** + **who we've done it for** + **what changed**. Check competitors' claims (web search) so it's not what everyone says. Never "a leading…" or "we are known for…". Use a fee or risk term only if the fee model shows it's true.
-  - **Offer** (optional, **email only**): something small and specific they can try, useful even if they never buy, straight out of the differentiator. Take it from the Company Profile or `my-material/` if one exists. If there isn't one, leave "Offer: —" and say in the "Change it" line that they can add one.
+- **Differentiator / Solution:** one short line: **the solution** we bring to this problem and **what we do differently**, from the customer's side, that matters to this person. Strong ones say **what we do that fits them** + **who we've done it for** + **what changed**. Check competitors' claims (web search) so it's not what everyone says. Never "a leading…" or "we are known for…". Use a fee or risk term only if the fee model shows it's true. No offer here: offers are for email only and stay on standby (`agents/09-email.md`).
 - **Proof line:** a similar customer plus a specific result, from the proof bank. Unnamed unless permission is confirmed. Never round up a number.
 
 > **SM3 Planner · First contact · Elevator pitch elements**
 >
-> | Problem | Impact | Differentiator / Offer | Proof line |
+> | Problem | Impact | Differentiator / Solution | Proof line |
 > |---|---|---|---|
-> | … | … | Differentiator: … · Offer (email only): … | … |
+> | … | … | … | … |
 
 Then the three choices (SKILL.md):
 1. **Go ahead**: save these and write the elevator pitch
-2. **Change it**: tell me the box, or write your own (an offer you can make, for example)
+2. **Change it**: tell me the box, or write your own
 3. **More**: more options for any box (name the box)
 
 ## Step 2: the elevator pitch (only the pitch)
