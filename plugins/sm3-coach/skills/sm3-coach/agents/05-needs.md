@@ -62,7 +62,7 @@ Then stop and wait.
 
 - **One of the 5:** save the **Name** and **Role** in the PROFIT section's header and go to Step 3.
 - **Their own contact:**
-  1. Keep their details as given; the account stays the same. Use the LinkedIn URL only for business clues (title, team, time in role). If the page doesn't open, search the name and company on the web instead; never ask for a LinkedIn login. If what you find doesn't match (a different title, or they've moved), say so in one line.
+  1. Keep their details as given; the account stays the same. Use the LinkedIn URL only for business clues (title, team, time in role). Open it in Claude's browser if the participant is signed in to LinkedIn there (SKILL.md, "LinkedIn in Claude's browser"); otherwise search the name and company on the web. Never ask for a password. If what you find doesn't match (a different title, or they've moved), say so in one line.
   2. If their role choice looks off, suggest one change in one line (e.g. "As Head of Digital, he is more likely User / Coach than VETO"); their choice wins.
   3. Write this person's **Need** and **Need Behind the Need** the same way as Step 1, and show one short table:
 

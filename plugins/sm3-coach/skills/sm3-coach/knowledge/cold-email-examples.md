@@ -11,7 +11,7 @@
 - **What we can do + outcome (the default):** one sentence: how we helped a similar client solve **the same challenge** with what we sell, and the result. *"We recently helped (Client 1), another fund house, increase NFO registrations by (X%) through targeted investor campaigns and a simpler sign-up journey."* The result must answer the challenge line (more sign-ups → a registrations result; lower cost → a cost result).
 - **Offer (on standby):** the offer is used only when the participant asks for it. Then it replaces "what we can do", and the proof stays as the outcome.
 - **Interest question:** one easy question they can answer in a word. Never ask for a meeting or time.
-- **40 to 75 words** (aim for about 50). 1 or 2 sentences per paragraph. Subject: 1 to 3 plain words that look internal.
+- **50 to 75 words**, never more than 75. 1 or 2 sentences per paragraph. Subject: 1 to 3 plain words that look internal.
 
 ---
 
@@ -178,7 +178,8 @@
 Run this on every Email 1 draft (and the follow-ups). Fix anything that fails, then show only the final version, with its word count.
 
 **Keep it short and easy to read**
-- [ ] 25 to 50 words is best; never more than 75
+- [ ] 50 to 75 words; never more than 75 (the extra words only where they make a reply more likely)
+- [ ] Every sentence at most 2 lines on a phone (about 20 words; most under 15)
 - [ ] Simple words, a 3rd to 5th grade reading level, simple Indian English
 - [ ] Paragraphs of 1 or 2 sentences; easy to read on a phone
 - [ ] No warm-up lines: no "I hope you are doing well", no "My name is…"

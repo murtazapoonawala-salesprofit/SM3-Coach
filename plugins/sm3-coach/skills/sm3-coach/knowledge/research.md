@@ -40,7 +40,7 @@ When one search isn't enough, split the job and run several research agents **at
 - **Never invent** companies, people, figures, quotes, links or dates. If you can't find enough, show what you found and say what's missing.
 - **Date what changes.** News, job posts, launches and funding need a date. Older than about six months: say so.
 - **Separate fact from inference.** "Website lists 14 projects (source)" is a fact. "So they're likely a mid-size developer" is your inference; word it as one.
-- **Public information only.** Don't try to get around logins or paywalls. No scraping of personal profiles.
+- **Public information only.** Don't try to get around logins or paywalls. No scraping of personal profiles. The one login used is the participant's own LinkedIn in Claude's browser, signed in by them, read only, a few profiles at a time (SKILL.md, "LinkedIn in Claude's browser").
 - **Their own company's claims are claims.** In the Company Profile, keep "what they say" apart from "what the evidence shows".
 
 ## Showing research

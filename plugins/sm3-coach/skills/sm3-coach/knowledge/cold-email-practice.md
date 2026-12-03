@@ -29,7 +29,7 @@ Practical notes from outbound practitioners who send cold email at scale, adapte
 - Personalise by segment (the right line for each type of company), not with an AI line for every person.
 
 ## Copy
-- 30 to 75 words, under five sentences, reads like a note from a colleague. Plain text, no links or images, first-name signature.
+- 50 to 75 words, under five sentences, reads like a note from a colleague. Plain text, no links or images, first-name signature.
 - "You" and "I"; never brochure language. AI drafts often sound like an advert: use them for ideas, then edit in your own voice.
 - Low-effort CTAs: "Worth a look?", "Would this be relevant?", "Mind if I share more?". Never "Got 15 minutes?"
 - Subject: two or three plain words, lowercase, looks internal.

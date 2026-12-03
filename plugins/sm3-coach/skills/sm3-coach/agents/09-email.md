@@ -20,10 +20,11 @@ The cold email framework (exactly as taught): **Hi Firstname → Observation →
 
 Write for the chosen account, but so most lines would still be true for any company showing the same observation (only the name, the observation details and at most one line should need changing).
 
-**Before drafting, read the model emails in `knowledge/cold-email-examples.md` and match them:** about 50 words (never more than 75), the same shape, the same plain words.
+**Before drafting, read the model emails in `knowledge/cold-email-examples.md` and match them:** 50 to 75 words, the same shape, the same plain words.
 
 Every email:
-- **About 50 words (25 to 50 is best; never more than 75)**, plain text, short lines. Show the word count.
+- **50 to 75 words, never more than 75**, plain text, short lines. Show the word count. Use the room up to 75 only where it makes a reply more likely (a sharper observation detail, a clearer outcome, a proof that matches the challenge), never for warm-up lines.
+- **Easy to read (5th grade English):** short, everyday words; **every sentence at most 2 lines on a phone (about 20 words; most under 15)**; paragraphs of 1 or 2 sentences.
 - **No warm-up lines, no links, no attachments, no images.**
 - **More "you" than "I".**
 - **Asks for interest, not time**, ideally about the challenge: "Is getting more registrations before the NFO closes a focus for you?" Never "Can we schedule a call?".

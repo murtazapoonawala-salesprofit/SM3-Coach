@@ -30,7 +30,7 @@ Then stop and wait.
 
 1. **Find the actual people, first-hand:**
    - **Apollo first** (if the participant has connected it, `knowledge/apollo.md`): **people search** for this account (its website domain), across the teams that matter for what we sell (for an agency selling to an AMC: leadership, marketing, digital, sales and distribution, compliance, finance or procurement), senior levels first. It's free. Never reveal emails or phone numbers (they cost credits).
-   - **Apollo not connected: LinkedIn.** Search LinkedIn through web search (e.g. `site:linkedin.com/in "WhiteOak Capital" marketing head`) and the company's LinkedIn "People" results that show in search, for the same teams. Say in one line: "Connect Apollo (Settings → Connectors) for more names, first-hand."
+   - **Apollo not connected: LinkedIn in Claude's browser** (SKILL.md, "LinkedIn in Claude's browser"): the participant signs in to their own LinkedIn in the browser pane; search the company's people for the same teams, read only. If the browser isn't available, search LinkedIn through web search (e.g. `site:linkedin.com/in "WhiteOak Capital" marketing head`). Say in one line: "Connect Apollo (Settings → Connectors) for more names, first-hand."
    - **Then check each name** on the company's own website (leadership and team pages, key personnel notices, press releases), news quotes and public search. Keep the current title and city.
 2. **Pick the 5 most relevant** to what we sell and to this account's opportunity: the people who would decide, use, check or champion it. Prefer people the observation touches (e.g. whoever runs the NFO's marketing).
 3. **Then put each one in a role** (workshop slide: VETO, User, Gatekeeper, Coach), from their real title, team and seniority:

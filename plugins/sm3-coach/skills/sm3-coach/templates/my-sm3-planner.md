@@ -110,6 +110,9 @@ To call [ ] for [ ] by [ ].
 - **Target worked back, weekly check, 30-day plan:**
 
 ## Other work (Assistant mode)
+
+**Outreach lists:** [file name · reason to reach out · e.g. 8 of 24 done]
+
 [Anything made outside the planner path. One block each: date · what · for whom · the final version.]
 
 ---

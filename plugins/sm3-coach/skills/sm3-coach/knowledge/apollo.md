@@ -8,7 +8,7 @@ If Apollo tools are available to you in this conversation (for example a company
 
 ## Rules
 
-- **Search only.** Company search for the accounts; **people search** (free) for the decision influencers: Apollo is the first place to find the real people at the chosen account; if it isn't connected, use LinkedIn through web search (`agents/04-people.md`). Don't reveal emails or phone numbers, enrich contacts, add people to lists, or create sequences unless the participant asks and agrees to the credits.
+- **Search only.** Company search for the accounts; **people search** (free) for the decision influencers: Apollo is the first place to find the real people at the chosen account; if it isn't connected, use LinkedIn in Claude's browser, signed in by the participant, or through web search (`agents/04-people.md`). Don't reveal emails or phone numbers, enrich contacts, add people to lists, or create sequences unless the participant asks and agrees to the credits.
 - **Know what costs credits.** Through the connector:
   - **Free:** organization lookup (one company by name or domain), people search (names and titles, with surnames often masked), and searching the participant's own saved accounts.
   - **1 credit per request:** company search, and job postings for a company. Paging through results costs 1 credit per page.
