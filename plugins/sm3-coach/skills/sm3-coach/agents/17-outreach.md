@@ -63,18 +63,31 @@ Ask before each card:
 
 > Ready for **contact 1 of 24**: [Name], [Designation], [Company]?
 
-On yes, say in one line "Researching [Company]; this takes a minute or two." Then work through these **silently** and show only the card.
+On yes, say in one line "Researching [Company] and [Firstname]; this takes a few minutes." Then work through these **silently** and show only the card.
+
+**Never trade research for speed.** A card is only worth sending if it's built on real, current facts about this company and this person. Do the full research below for every contact, even when it takes a few minutes. If a step couldn't be done (for example, LinkedIn not signed in), say so in the card's **Checked** line.
 
 ### Behind the scenes (never shown)
 
-1. **The company, once.** Research the company only once per session; the next contact at the same company reuses it.
+1. **The company (once per company per session; the next contact at the same company reuses it).** At the least, check:
+   - the company's own site, press releases and social pages;
+   - news from the last 90 days (web search);
+   - the source that proves the observation type (for NFOs: the AMFI or SEBI NFO list and the fund house's NFO page; for hiring: careers page and job boards; for launches: the registry or launch page);
+   - **if we sell marketing:** what they're running now (Google Ads Transparency Center, Meta Ad Library) and what their competitors are running;
+   - which proof in the proof bank best matches what you found.
+   For a big or busy company, run 2 or 3 parallel research agents (`knowledge/research.md`).
    - List **every observation** you can find: **external first** (a launch, filing, funding, expansion, a new leader, a hiring drive, live ads or no ads while competitors run them, a new rule that hits them; `knowledge/triggers.md`), in the last 90 days or coming soon, seen at the source with a date and link.
    - **Pick the one most relevant:** it connects to what we sell, it's the most recent and specific, and it touches **this person's role**. Two contacts at one company can get different observations if their roles differ.
    - **No external observation passes the three tests?** Use an **internal** one (an industry trend, or a pain point we know from similar customers in the proof bank) and label it Internal. Never invent one.
-2. **The person.** Check they still hold this role at this company: the LinkedIn URL in Claude's browser (if the participant is signed in), else Apollo people search, else web search. If they seem to have moved, say so in one line and ask: **skip**, or **write for their new company**. Work out their role (VETO / User / Gatekeeper / Coach) and likely Need from the title, silently.
-3. **Why-Now Hypothesis:** the workshop formula (`agents/06-why-now.md`), about 35 words, for this person's role.
+2. **The person (every contact, even at the same company).**
+   - **Open their LinkedIn profile** in Claude's browser (SKILL.md, "LinkedIn in Claude's browser"; ask them to sign in the first time): current title, time in role, what they're responsible for, and their last 2 or 3 posts or activity. No browser or not signed in: Apollo people search, then web search.
+   - **Web search their name and company** for interviews, quotes, talks or articles in the last 12 months.
+   - Use **one** personal detail only if it makes the observation or pitch sharper (a post about the NFO, a quote about growing digital investors). Never anything personal.
+   - If they seem to have moved, say so in one line and ask: **skip**, or **write for their new company**.
+   - Work out their role (VETO / User / Gatekeeper / Coach) and likely Need from what you found, silently. **Two people at the same company get different cards**: the observation, the pitch and the email follow each one's role and what they care about.
+3. **Why-Now Hypothesis:** the workshop formula, exactly: **Because [what we saw], [Firstname] may be under stress to [pressure], so they may value [outcome].** About 35 words, for this person's role (`agents/06-why-now.md`).
 4. **Opener** (said first on the call): **permission + observation in one line**, under about 20 words. *"Hi [Firstname], [our first name] from [our company]. I saw [the observation in a few words]. Got 30 seconds?"* Never "Is this a good time?"
-5. **Elevator pitch** (said after they say yes): `agents/07-pitch.md` Step 2 rules: **3 sentences, about 35 to 50 words**, Problem → Impact → Differentiator → small call to action (15 minutes), made for this role. No offer. Don't repeat the opener's observation word for word.
+5. **Elevator pitch** (said after they say yes): follow `agents/07-pitch.md` Step 2 exactly: **Problem → Impact → What we do → Proof → Call to action**, 4 or 5 short sentences, **about 50 to 75 words**; what we do said the way you'd explain it to a friend outside marketing; a proof line matched to the problem; a natural ask ("Can we meet for 15 minutes this week? I'll show you what worked for them."). For a CEO or business head, business words only. No offer. Don't repeat the opener's observation word for word.
 6. **Email** (`agents/09-email.md` framework and rules: **Hi Firstname → Observation → Challenge → What we can do + Outcome → Interest question**):
    - **Subject line first**, always: 1 to 3 plain words from the body that look internal ("flexi cap nfo").
    - **50 to 75 words, never more than 75.** Use the extra room only where it makes a reply more likely: a sharper observation detail, a clearer outcome, a proof that matches the challenge. Never for warm-up lines.
@@ -89,7 +102,7 @@ On yes, say in one line "Researching [Company]; this takes a minute or two." The
 ---
 **Battle card · [n] of [total]**
 **[Firstname Lastname]** · [Designation] · [Location]
-**[Company]** · [LinkedIn ✓ / LinkedIn: to verify]
+**[Company]** · [LinkedIn ✓ (profile opened, role matches) / LinkedIn: not checked]
 
 **Observation** · [External / Internal] · [date] · [source link]
 [one plain line, about 20 words]
@@ -101,7 +114,7 @@ On yes, say in one line "Researching [Company]; this takes a minute or two." The
 > [one line, under about 20 words]
 
 **Elevator pitch** · [n] words
-> [3 sentences]
+> [4 or 5 short sentences]
 
 **Email** · [n] words
 (code block, so it copies in one click)
@@ -118,10 +131,12 @@ Hi [Firstname],
 [interest question]
 
 [participant's first name]
+
+**Checked:** [short list, e.g. AMFI NFO list · company news · Google and Meta ad libraries · LinkedIn profile and 2 recent posts]
 ---
 ```
 
-Put the email, from "Subject:" to the signature, inside a plain code block. Nothing else on the card: no Need, no role, no research notes, no "why I chose this". Only if something truly needs checking, one line under the card: **Please check:** [what, e.g. "surname to verify on LinkedIn"].
+Put the email, from "Subject:" to the signature, inside a plain code block. The **Checked** line is one line (what you looked at, not what you found). Nothing else on the card: no Need, no role, no research notes, no "why I chose this". Only if something truly needs checking, one line under the card: **Please check:** [what, e.g. "surname to verify on LinkedIn"].
 
 Then:
 

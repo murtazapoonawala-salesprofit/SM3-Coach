@@ -28,13 +28,23 @@ Then the three choices (SKILL.md):
 
 ## Step 2: the elevator pitch (only the pitch)
 
-Join the four elements: **Problem → Impact → Differentiator → Call to Action** (the deck's four steps).
-- **Short and concise: 3 sentences, about 35 to 50 words** (15 to 20 seconds spoken), like the deck's examples: *"With your upcoming NFO, reaching the right investors within a limited subscription window could be challenging, affecting fund mobilization. We help AMCs run targeted investor acquisition campaigns. Can we spend 15 minutes discussing your upcoming NFO targets?"*
-- Opens with the problem, never with the company or product.
-- **Small call to action:** the next conversation (15 minutes).
-- Made for **this person's role** (their KPI and NBTN), not one pitch for everyone.
+Join the elements in this order: **Problem → Impact → What we do (Differentiator / Solution) → Proof → Call to Action** (the deck's four steps, with the proof line added so the claim is believable).
+- **4 or 5 short sentences, about 50 to 75 words** (20 to 30 seconds spoken). Short sentences, simple words: longer than the deck's 3-sentence example is fine, unclear is not.
+- **Problem and Impact in this person's words.** A CEO or business head hears business words: money raised, applications, investors, cost. A marketing or digital head can hear "ads" and "landing page", still in plain words. No marketing jargon for anyone (CPA, funnel, retargeting, conversion, "cost more to win").
+- **What we do, the way you'd explain it to a friend outside marketing:** a concrete action and what it does. Not "we shift NFO budgets daily to the searches that bring applications", but "We run NFO ads only for fund houses. Every day we check which ads bring real applications and put more money behind those."
+- **Proof:** one short line from the proof bank, matched to the problem, unnamed unless permission is confirmed. "For a top-20 fund house, this cut the cost of each application by 24%."
+- **Call to action: a natural, easy ask that Indian buyers are used to**, with a reason to say yes: "Can we meet for 15 minutes this week? I'll show you what worked for them." or "Would 15 minutes on Tuesday or Thursday work? I'll share how we did it." Never "compare notes", "hop on a call", "pick your brain", "touch base", "circle back".
+- **Every sentence makes sense on its own**, first time, to a busy person who isn't a marketer. No clipped phrases that need decoding.
+- Opens with the problem, never with the company or product. Made for **this person's role** (their KPI and NBTN), not one pitch for everyone.
 - **No offer in the pitch** (offers are for email). No call opener here.
-- Said aloud: short sentences, no jargon, in their voice (Voice profile).
+- Said aloud, in their voice (Voice profile).
+
+**Examples (DigitalEdge, from a test run):**
+
+| For | Too hard to follow | Clear |
+|---|---|---|
+| Head of Digital | When two NFOs run back to back, each application often costs more, because the same investors see the same ads. We work only with fund houses and shift NFO budgets daily to the searches that bring applications. Could we take 15 minutes to compare notes before your next launch? | When two NFOs run back to back, the same investors keep seeing the same ads, so each application costs more. We run NFO ads only for fund houses. Every day we check which ads bring real applications and put more money behind those. For a top-20 fund house, this cut the cost of each application by 24%. Can we meet for 15 minutes this week? I'll show you how we did it. |
+| CEO | When several NFOs open together, investors apply to the funds they see online, and the rest cost more to win. We work only with fund houses and report cost per application every week; for a top-20 AMC, it fell 24%. Could we take 15 minutes this week? | Right now, several NFOs are open at the same time. Investors usually put money in the funds they keep seeing online, so a fund without ads gets missed. We run NFO ads only for fund houses, and every week we show you what each application cost. For a top-20 fund house, a third of NFO applications came through digital, at 24% lower cost. Can we meet for 15 minutes this week? |
 
 > **SM3 Planner · First contact · Elevator pitch · [Name]**
 >
